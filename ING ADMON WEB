@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Soluciones GEA — Ingenieros en Administración</title>
+  <meta name="description" content="Soluciones GEA: Consultoría y proyectos administrativos y de ingeniería organizacional para empresas que buscan optimizar procesos, tecnología y talento." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#0ea5a4;
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      --maxw:1100px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#041226);color:#e6eef6}
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;background:linear-gradient(135deg,var(--accent),#4dd0e1);border-radius:12px;display:grid;place-items:center;font-weight:800;color:#042028}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;padding:46px 0;align-items:center}
+    .hero h1{font-size:34px;margin:0 0 10px;line-height:1.05}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);color:#022; padding:12px 18px;border-radius:10px;font-weight:700;border:none;cursor:pointer}
+    .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:0 6px 30px rgba(3,7,18,0.6)}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+    .service h3{margin:8px 0 6px}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+    .project{padding:14px;border-radius:12px;background:var(--glass);min-height:120px}
+    .team{display:flex;gap:18px;margin-top:18px;flex-wrap:wrap}
+    .member{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:12px;border-radius:12px;width:200px;text-align:center}
+    .member img{width:120px;height:120px;object-fit:cover;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,0.5);margin-bottom:10px}
+    footer{margin-top:38px;padding:18px 0;color:var(--muted);font-size:14px;border-top:1px solid rgba(255,255,255,0.03)}
+    form{display:grid;gap:10px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:12px;border-radius:8px;color:inherit}
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .services,.projects{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>GEA</div>
+        <div>
+          <div style="font-weight:800">Soluciones GEA</div>
+          <div style="font-size:13px;color:var(--muted)">Ingenieros en Administración</div>
+        </div>
+      </div>
+      <nav aria-label="Menú principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Optimizamos procesos, lideramos cambios.</h1>
+          <p class="lead">Somos un equipo de ingenieros en Administración de Empresas apasionados por transformar ideas en soluciones estratégicas y eficientes.
+<p class="lead">Nuestro objetivo es ayudar a organizaciones de todos los tamaños a optimizar sus procesos, mejorar su rentabilidad y alcanzar un crecimiento sostenible.<br>
+<p class="lead">Con una combinación de conocimientos técnicos, habilidades analíticas y visión empresarial, ofrecemos un enfoque integral que integra planificación estratégica, gestión de proyectos, análisis financiero y desarrollo organizacional. Cada proyecto que emprendemos se basa en la innovación, la responsabilidad y un compromiso firme con la excelencia.<br>
+<p class="lead">En Soluciones GEA creemos que los desafíos empresariales son oportunidades para generar valor. Trabajamos codo a codo con nuestros clientes, escuchando sus necesidades y diseñando soluciones personalizadas que impulsan resultados medibles.<br>
+<p class="lead">Nuestro compromiso es ser un aliado confiable en el camino hacia el éxito empresarial.</p>
+          <div class="card">
+            <strong>Qué hacemos</strong>
+            <p class="lead" style="margin:6px 0 0">Consultoría en mejora de procesos, implementación de sistemas administrativos, gestión de proyectos y desarrollo de talento humano.</p>
+            <div style="margin-top:14px" class="cta">
+              <button class="btn" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Contactar</button>
+              <button class="btn secondary">Descargar brochure</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3>Nuestra propuesta de valor</h3>
+          <ul style="color:var(--muted);margin:10px 0 0;padding-left:18px">
+            <li>Enfoque cuantitativo y práctico</li>
+            <li>Proyectos llave en mano</li>
+            <li>Equipo multidisciplinario</li>
+            <li>Resultados medibles</li>
+<li>Acompañamiento personalizado</li>
+<li>Inovacion y Eficiencia</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section id="servicios" class="card" style="margin-top:18px">
+        <h2>Servicios</h2>
+        <div class="services">
+          <div class="service">
+            <strong>Consultoría Estratégica</strong>
+            <p class="lead">Desarrollo de planes de crecimiento y expansión.<br>
+Diseño de estrategias para mejorar competitividad y rentabilidad.</p>
+          </div>
+          <div class="service">
+            <strong>Optimización de Procesos</strong>
+            <p class="lead">Identificación y mejora de procesos internos.<br>
+Reducción de costos y aumento de eficiencia operativa.</p>
+          </div>
+          <div class="service">
+            <strong>Análisis Financiero y Presupuestario</strong>
+            <p class="lead">Evaluación de la salud financiera de la empresa.<br>
+Elaboración de presupuestos y proyecciones sostenibles.</p>
+          </div>
+          <div class="service">
+            <strong>Gestión de Proyectos</strong>
+            <p class="lead">Planificación e implementación de iniciativas empresariales.<br>
+Monitoreo y seguimiento para asegurar resultados medibles.</p>
+          </div>
+          <div class="service">
+            <strong>Desarrollo Organizacional</strong>
+            <p class="lead">Diseño de estructuras organizacionales eficientes.<br>
+Mejora de la cultura corporativa y la productividad del equipo.</p>
+          </div>
+          <div class="service">
+            <strong>Capacitación y Asesoría</strong>
+            <p class="lead">Formación en gestión empresarial, finanzas y liderazgo.<br>
+Acompañamiento personalizado según las necesidades de la empresa.</p>
+          </div>
+      </section>
+
+      <section id="proyectos" style="margin-top:18px">
+        <h2>Proyectos recientes</h2>
+        <div class="projects">
+          <div class="project card">
+            <h4>Optimización logística — Industria alimentaria</h4>
+            <p class="lead">Reducción de 22% en tiempos de ciclo y mejora en niveles de servicio.</p>
+          </div>
+          <div class="project card">
+            <h4>Implementación ERP — Servicios</h4>
+            <p class="lead">Integración financiera y operaciones en 5 meses, con capacitación incluida.</p>
+          </div>
+          <div class="project card">
+            <h4>Transformación digital — Manufactura</h4>
+            <p class="lead">Dashboards para toma de decisiones en tiempo real y automatización de reportes.</p>
+          </div>
+<div class="project card">
+            <h4>Optimizacion de cadena de suministros — Alimentos del Valle</h4>
+            <p class="lead">Reducción del 20% en tiempos de entrega y optimización de inventarios.</p>
+          </div>
+<div class="project card">
+            <h4>Plan estrategico de expansion — TechNova S.A</h4>
+            <p class="lead">Diseño de un plan de crecimiento a 3 años, incluyendo estudios de mercado y proyecciones financieras.</p>
+          </div>
+<div class="project card">
+            <h4>Capacitacion financiera — StartUp Innovatech</h4>
+            <p class="lead"> Realizamos talleres sobre análisis financiero, control de gastos y proyecciones presupuestarias.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="equipo" class="card" style="margin-top:18px">
+        <h2>Nuestro equipo</h2>
+        <div class="team"><br>
+<br>
+<div><br></div>
+<div><br></div>
+<br>
+<br>
+<div><br></div>
+<div><br></div>
+<br>
+<br>
+<div><br></div>
+<div><br></div>
+<br>
+
+          <div class="member">
+            <img src="images/emmanuel.jpeg" alt="Foto de Emmanuel Aguilera Reyes">
+            <strong>Emmanuel Aguilera Reyes</strong>
+            <div style="font-size:13px;color:var(--muted)">Consultor Senior</div>
+            <p class="lead">Especialista en administración estratégica y procesos organizacionales.</p>
+          </div><br>
+
+          <div class="member">
+            <img src="images/kesil.jpeg" alt="Foto de Kesil Kislev Otero Guzman"><br>
+            <strong>Kesil Kislev Otero Guzman</strong>
+            <div style="font-size:13px;color:var(--muted)">Gestor de Proyectos</div>
+            <p class="lead">Experiencia en metodologías ágiles y dirección de proyectos.</p>
+          </div><br>
+
+          <div class="member">
+            <img src="images/monserrat.jpeg" alt="Foto de Monserrat Hernandez Licona">
+            <strong>Monserrat Hernandez Licona</strong>
+            <div style="font-size:13px;color:var(--muted)">Especialista en Talento</div>
+            <p class="lead">Diseño e implementación de programas de desarrollo humano.</p>
+          </div><br>
+
+<br>
+<div><br></div>
+<div><br></div>
+<br>
+<br>
+<div><br></div>
+<div><br></div>
+<br>
+<br>
+<div><br></div>
+<div><br></div>
+<br><br>
+<div><br></div>
+<div><br></div>
+<br>
+<br>
+<div><br></div>
+<div><br></div>
+<br>
+<br>
+<div><br></div>
+<div><br></div>
+<br>
+<br>
+<div><br></div>
+<div><br></div>
+<br>
+<br>
+<div><br></div>
+<div><br></div>
+          <div class="member">
+            <img src="images/marbella.jpeg" alt="Foto de Marbella Keren Vicencio Cristobal">
+            <strong>Marbella Keren Vicencio Cristobal</strong>
+            <div style="font-size:13px;color:var(--muted)">Analista de Sistemas</div>
+            <p class="lead">Implementaciones tecnológicas y automatización administrativa.</p>
+          </div>
+          <div class="member">
+            <img src="images/miguel.jpeg" alt="Foto de Miguel Angel Cabecera Lugo">
+            <strong>Miguel Angel Cabecera Lugo</strong>
+            <div style="font-size:13px;color:var(--muted)">Consultor Financiero</div>
+            <p class="lead">Optimización de costos y análisis de rentabilidad empresarial.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="card" style="margin-top:18px">
+        <h2>Contacto</h2>
+        <p class="lead">Envía tus datos y te contactamos para una consultoría inicial sin costo.</p>
+        <form onsubmit="handleSubmit(event)">
+          <input type="text" id="name" placeholder="Nombre completo" required />
+          <input type="email" id="email" placeholder="Correo electrónico" required />
+          <input type="text" id="company" placeholder="Empresa (opcional)" />
+          <textarea id="message" rows="4" placeholder="¿En qué podemos ayudarte?" required></textarea>
+          <div style="display:flex;gap:10px;align-items:center">
+            <button class="btn" type="submit">Enviar</button>
+            <button class="btn secondary" type="button" onclick="window.location.href='mailto:contacto@geaconsultores.com'">Enviar por correo</button>
+          </div>
+          <div id="status" style="color:var(--muted);font-size:13px;margin-top:8px"></div>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <strong>Soluciones GEA</strong> — Ingenieros en Administración · Todos los derechos reservados</div>
+        <div style="color:var(--muted)">Av Independencia, Alamo Veracruz · (+52) 765 115 2974</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const msg = document.getElementById('message').value.trim();
+      const status = document.getElementById('status');
+      if(!name || !email || !msg){ status.textContent = 'Por favor completa los campos obligatorios.'; return }
+      // Simula envío — reemplaza con integración real (Zapier / backend) cuando lo desees
+      status.textContent = 'Enviando...';
+      setTimeout(()=>{ status.textContent = '¡Gracias! Hemos recibido tu mensaje y te contactaremos pronto.'; document.querySelector('form').reset(); }, 900);
+    }
+  </script>
+</body>
+</html>
